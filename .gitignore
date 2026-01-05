@@ -1,0 +1,22 @@
+# Ignore model weights and checkpoints
+output/
+task_output/
+eval_*/
+*.bin
+*.pt
+
+# Ignore large datasets
+data/
+*.conllu
+*.txt
+
+# Ignore logs and environment
+logs_*.txt
+*.log
+venv/
+anaconda3/
+.vscode/
+
+# Ignore system files
+.DS_Store
+__pycache__/

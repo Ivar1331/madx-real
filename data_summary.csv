@@ -1,0 +1,10 @@
+File,Language,Split,Sentences,Tokens,Output_File
+en_ewt-ud-train.conllu,en,train,12544,207228,en_ewt-ud-train.txt
+en_ewt-ud-test.conllu,en,test,2077,25450,en_ewt-ud-test.txt
+hi_hdtb-ud-train.conllu,hi,train,13306,281057,hi_hdtb-ud-train.txt
+fr_gsd-ud-dev.conllu,fr,dev,1476,36778,fr_gsd-ud-dev.txt
+hi_hdtb-ud-dev.conllu,hi,dev,1659,35217,hi_hdtb-ud-dev.txt
+hi_hdtb-ud-test.conllu,hi,test,1684,35430,hi_hdtb-ud-test.txt
+en_ewt-ud-dev.conllu,en,dev,2001,25510,en_ewt-ud-dev.txt
+fr_gsd-ud-train.conllu,fr,train,14450,364334,fr_gsd-ud-train.txt
+fr_gsd-ud-test.conllu,fr,test,416,10296,fr_gsd-ud-test.txt
