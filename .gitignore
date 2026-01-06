@@ -1,22 +1,18 @@
-# Ignore model weights and checkpoints
+# Ignore model weights and adapters
 output/
-task_output/
-eval_*/
-*.bin
-*.pt
+task_output*/
+temp_sweep*/
 
-# Ignore large datasets
+# Ignore datasets
 data/
 *.conllu
 *.txt
+*.csv
 
-# Ignore logs and environment
-logs_*.txt
-*.log
-venv/
-anaconda3/
-.vscode/
+# Ignore logs
+logs*/
+nohup.out
 
-# Ignore system files
-.DS_Store
+# Python cache
 __pycache__/
+*.pyc

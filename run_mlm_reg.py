@@ -660,6 +660,8 @@ def main():
     # Initialize our Trainer
     # Change AdapterTrainer to RegularizedAdapterTrainer
     trainer_class = RegularizedAdapterTrainer if adapter_args.train_adapter else Trainer
+    if(adapter_args.train_adapter):
+        print("yes available")
     trainer = trainer_class(
         model=model,
         args=training_args,
